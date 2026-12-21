@@ -15,7 +15,7 @@ channel_targets:
 krb5:
 - '1.22'
 libintl_devel:
-- '0.25'
+- '1'
 libntlm:
 - '1'
 macos_machine:
